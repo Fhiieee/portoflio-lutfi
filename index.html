@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamad Lutfi Majid - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Fraunces (display) + Plus Jakarta Sans (body) + JetBrains Mono (labels) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Floating Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand"><span class="brand-mark"></span>MLM.</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="active"><i class="fas fa-home"></i> <span id="nav-home">Home</span></a></li>
+                <li><a href="#about"><i class="far fa-user"></i> <span id="nav-about">About</span></a></li>
+                <li><a href="#experience"><i class="fas fa-suitcase"></i> <span id="nav-exp">Experience</span></a></li>
+                <li><a href="#projects"><i class="far fa-folder"></i> <span id="nav-proj">Projects</span></a></li>
+                <li><a href="#contact"><i class="far fa-envelope"></i> <span id="nav-contact">Contact</span></a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="nav-lang" id="lang-toggle" title="Change Language">
+                    <i class="fas fa-globe"></i> <span id="lang-text">EN</span>
+                </div>
+                <!-- Tombol Dark/Light Mode -->
+                <div class="theme-toggle" id="theme-toggle" title="Toggle Dark/Light Mode">
+                    <i class="fas fa-moon"></i>
+                </div>
+                <button class="nav-burger" id="nav-burger" aria-label="Open menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+        <div class="nav-mobile-panel" id="nav-mobile-panel">
+            <ul class="nav-mobile-menu">
+                <li><a href="#home" class="active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#about"><i class="far fa-user"></i> About</a></li>
+                <li><a href="#experience"><i class="fas fa-suitcase"></i> Experience</a></li>
+                <li><a href="#projects"><i class="far fa-folder"></i> Projects</a></li>
+                <li><a href="#contact"><i class="far fa-envelope"></i> Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section container">
+            <div class="hero-grid-bg" aria-hidden="true"></div>
+            <div class="hero-content" data-reveal>
+                <p class="greeting" id="hero-greeting"><span class="greeting-dot"></span>HELLO, I AM</p>
+                <h1 class="name">Mohamad Lutfi <br><span class="highlight-blue">Majid</span><span class="dot">.</span> </h1>
+                <h2 class="role"><span class="role-tag" id="hero-role">Information Systems Student</span></h2>
+
+                <div class="social-icons">
+                    <a href="https://github.com/fhiieee" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://instagram.com/mohammad.lutfi24" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/mohamad-lutfi-4695202b6" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                </div>
+
+                <p class="description" id="hero-desc">
+                    Building functional, interactive, and user-centric systems with an interest in financial technology innovation and data processing. 
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary"><i class="far fa-folder"></i> <span id="btn-projects">View Projects</span></a>
+                    <a href="#contact" class="btn btn-outline"><i class="far fa-envelope"></i> <span id="btn-contact">Contact Me</span></a>
+                </div>
+            </div>
+            
+            <div class="hero-image-card" id="tilt-card" data-reveal data-reveal-delay="1">
+                <!-- Ganti dengan fotomu -->
+                <img src="images/profile.jpeg" alt="Mohamad Lutfi Majid" class="profile-pic">
+                <div class="glass-card">
+                    <div class="user-status">
+                        <img src="images/pp.jpeg" alt="Avatar" class="avatar-small">
+                        <div class="status-info">
+                            <span class="username">@fhiieee</span> 
+                            <span class="online"><span class="green-dot"></span> Online</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn-glass">Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section container">
+            <span class="section-eyebrow" data-reveal>About Me</span>
+            <div class="about-grid">
+                <div class="about-image-container" data-reveal>
+                    <div class="about-bg-shadow"></div>
+                    <img src="images/about.jpeg" alt="Mohamad Lutfi" class="about-main-pic">
+                </div>
+
+                <div class="about-content" data-reveal data-reveal-delay="1">
+                    <div class="about-header-badges">
+                        <div class="about-badge-row">
+                            <span class="iam-text" id="badge-iam">I AM</span>
+                            <span class="about-badge badge-blue">MOHAMAD LUTFI</span>
+                        </div>
+                        <div class="about-badge-row">
+                            <span class="about-badge badge-green" id="badge-role">INFORMATION SYSTEMS STUDENT</span>
+                        </div>
+                    </div>
+                    
+                    <div class="about-description-box">
+                        <p class="about-desc-text" id="about-text-1">
+                            Fifth-semester Information Systems student at the University of Jember with a strong interest in software development, system analysis and design, IT governance, and database management.
+                        </p>
+                        <p class="about-desc-text" id="about-text-2">
+                            Skilled in data processing, system documentation, and requirements analysis. Seeking an internship opportunity to apply my technical skills in building scalable, efficient, and user-centric digital solutions.
+                        </p>
+                    </div>
+                    
+                    <a href="assets/CV_Mohamad_Lutfi.pdf" download="CV_Mohamad_Lutfi.pdf" class="btn-download-cv">
+                        <i class="fas fa-download"></i> DOWNLOAD CV
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Skills Section -->
+        <section class="skills-section container">
+            <h2 class="section-title text-center" data-reveal>Tech <span class="highlight-pink">Skills</span>.</h2>
+            
+            <div class="marquee-wrapper" data-reveal>
+                <div class="marquee-track track-left">
+                    <div class="skill-pill"><i class="fab fa-laravel" style="color: #FF2D20;"></i> Laravel</div> 
+                    <div class="skill-pill"><i class="fas fa-database" style="color: #4479A1;"></i> MySQL</div> 
+                    <div class="skill-pill"><i class="fab fa-python" style="color: #3776AB;"></i> Python</div>
+                    <div class="skill-pill"><i class="fab fa-html" style="color: #E34F26;"></i> HTML</div>
+                    <div class="skill-pill"><i class="fab fa-css-alt" style="color: #1572B6;"></i> CSS</div>
+                    <div class="skill-pill"><i class="fas fa-database" style="color: #336791;"></i> PostgreSQL</div>
+                    
+                    <div class="skill-pill"><i class="fab fa-laravel" style="color: #FF2D20;"></i> Laravel</div> 
+                    <div class="skill-pill"><i class="fas fa-database" style="color: #4479A1;"></i> MySQL</div> 
+                    <div class="skill-pill"><i class="fab fa-python" style="color: #3776AB;"></i> Python</div>
+                    <div class="skill-pill"><i class="fab fa-html" style="color: #E34F26;"></i> HTML</div>
+                    <div class="skill-pill"><i class="fab fa-css-alt" style="color: #1572B6;"></i> CSS</div>
+                    <div class="skill-pill"><i class="fas fa-database" style="color: #336791;"></i> PostgreSQL</div>
+                </div>
+            </div>
+
+            <div class="marquee-wrapper" style="margin-top: 20px;" data-reveal data-reveal-delay="1">
+                <div class="marquee-track track-right">
+                    <div class="skill-pill"><i class="fas fa-palette" style="color: #00C4CC;"></i> Canva</div> 
+                    <div class="skill-pill"><i class="fab fa-windows" style="color: #68217A;"></i> C#</div>
+                    <div class="skill-pill"><i class="fab fa-js" style="color: #F7DF1E;"></i> JavaScript</div>
+                    <div class="skill-pill"><i class="fab fa-figma" style="color: #F24E1E;"></i> Figma</div>
+                    <div class="skill-pill"><i class="fab fa-php" style="color: #777BB4;"></i> PHP</div>
+                    <div class="skill-pill"><i class="fab fa-git-alt" style="color: #F05032;"></i> Git</div>
+                    
+                    <div class="skill-pill"><i class="fas fa-palette" style="color: #00C4CC;"></i> Canva</div> 
+                    <div class="skill-pill"><i class="fab fa-windows" style="color: #68217A;"></i> C#</div>
+                    <div class="skill-pill"><i class="fab fa-js" style="color: #F7DF1E;"></i> JavaScript</div>
+                    <div class="skill-pill"><i class="fab fa-figma" style="color: #F24E1E;"></i> Figma</div>
+                    <div class="skill-pill"><i class="fab fa-php" style="color: #777BB4;"></i> PHP</div>
+                    <div class="skill-pill"><i class="fab fa-git-alt" style="color: #F05032;"></i> Git</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section container">
+            <h2 class="section-title text-center" data-reveal>Work <span class="highlight-purple">Experience</span>.</h2>
+            
+            <!-- Experience 1: Practicum Assistant -->
+            <div class="exp-card-new" data-reveal>
+                <div class="exp-header-new">
+                    <div class="exp-title-wrapper">
+                        <div class="exp-icon-box"><i class="fas fa-laptop-code"></i></div>
+                        <div>
+                            <h3 class="exp-role-new">Practicum Assistant </h3>
+                            <h4 class="exp-company-new">Lab RPL (RyperLab) </h4>
+                        </div>
+                    </div>
+                    <div class="exp-meta-new">
+                        <span class="date"><i class="far fa-calendar"></i> <span id="date-exp1">2025 - Present</span> </span>
+                        <span class="location"><i class="fas fa-map-marker-alt"></i> Jember, Indonesia</span>
+                    </div>
+                </div>
+                <div class="exp-body-new">
+                    <ul class="exp-list-grid">
+                        <li id="desc-exp1-1">Assisted students during software engineering practicum sessions. </li>
+                        <li id="desc-exp1-2">Guided students in understanding practicum materials and assignments. </li>
+                        <li id="desc-exp1-3">Supported practicum preparation, documentation, and evaluation. </li>
+                    </ul>
+                </div>
+                <div class="exp-footer-new">
+                    <span class="tech-title"><i class="fas fa-code"></i> SKILLS USED</span>
+                    <div class="tech-pills">
+                        <span>Mentoring</span>
+                        <span>Software Engineering</span>
+                        <span>Documentation</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experience 2: UKM-O MACO -->
+            <div class="exp-card-new" data-reveal>
+                <div class="exp-header-new">
+                    <div class="exp-title-wrapper">
+                        <div class="exp-icon-box"><i class="fas fa-users"></i></div>
+                        <div>
+                            <h3 class="exp-role-new">Member Development Division (PSDA) </h3>
+                            <h4 class="exp-company-new">UKM-O MACO </h4>
+                        </div>
+                    </div>
+                    <div class="exp-meta-new">
+                        <span class="date"><i class="far fa-calendar"></i> <span id="date-exp2">Jan 2026 - Dec 2026</span> </span>
+                        <span class="location"><i class="fas fa-map-marker-alt"></i> Jember, Indonesia</span>
+                    </div>
+                </div>
+                <div class="exp-body-new">
+                    <ul class="exp-list-grid">
+                        <li id="desc-exp2-1">Assisted in organizing member development activities. </li>
+                        <li id="desc-exp2-2">Supported internal coordination among organization members. </li>
+                        <li id="desc-exp2-3">Contributed to member engagement programs. </li>
+                    </ul>
+                </div>
+                <div class="exp-footer-new">
+                    <span class="tech-title"><i class="fas fa-code"></i> SKILLS USED</span>
+                    <div class="tech-pills">
+                        <span>Leadership</span>
+                        <span>Event Organizing</span>
+                        <span>Communication</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="exp-card-new" data-reveal>
+                <div class="exp-header-new">
+                    <div class="exp-title-wrapper">
+                        <div class="exp-icon-box"><i class="fas fa-store"></i></div>
+                        <div>
+                            <h3 class="exp-role-new">Owner & Founder</h3>
+                            <h4 class="exp-company-new">outfit.lupica</h4>
+                        </div>
+                    </div>
+                    <div class="exp-meta-new">
+                        <span class="date"><i class="far fa-calendar"></i> <span id="date-exp3">2024 - Present</span> </span>
+                        <span class="location"><i class="fas fa-map-marker-alt"></i> Jember, Indonesia</span>
+                    </div>
+                </div>
+                <div class="exp-body-new">
+                    <ul class="exp-list-grid">
+                        <li>Managing end-to-end business operations, including supply chain management, financial tracking, and inventory control.</li>
+                        <li>Leveraging digital marketing strategies and e-commerce analytics to optimize online store performance and drive sales growth.</li>
+                        <li>Analyzing customer preferences and market trends to manage product sourcing and brand positioning.</li>
+                    </ul>
+                </div>
+                <div class="exp-footer-new">
+                    <span class="tech-title"><i class="fas fa-code"></i> SKILLS USED</span>
+                    <div class="tech-pills">
+                        <span>E-Commerce</span>
+                        <span>Digital Marketing</span>
+                        <span>Business Strategy</span>
+                        <span>Financial Management</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experience 3: Internship -->
+            <div class="exp-card-new" data-reveal>
+                <div class="exp-header-new">
+                    <div class="exp-title-wrapper">
+                        <div class="exp-icon-box"><i class="fas fa-hard-hat"></i></div>
+                        <div>
+                            <h3 class="exp-role-new">Internship Operator Grader </h3>
+                            <h4 class="exp-company-new">PT Pamapersada Nusantara </h4>
+                        </div>
+                    </div>
+                    <div class="exp-meta-new">
+                        <span class="date"><i class="far fa-calendar"></i> 2022 - 2023 </span>
+                        <span class="location"><i class="fas fa-map-marker-alt"></i> Indonesia</span>
+                    </div>
+                </div>
+                <div class="exp-body-new">
+                    <ul class="exp-list-grid">
+                        <li id="desc-exp3-1">Assisted in daily site operations and equipment management.</li>
+                        <li id="desc-exp3-2">Collaborated with the field team to ensure smooth workflow.</li>
+                    </ul>
+                </div>
+                <div class="exp-footer-new">
+                    <span class="tech-title"><i class="fas fa-code"></i> SKILLS USED</span>
+                    <div class="tech-pills">
+                        <span>Operations</span>
+                        <span>Teamwork</span>
+                        <span>Equipment Handling</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section container">
+            <h2 class="section-title text-center" data-reveal>Featured <span class="highlight-yellow">Works</span>.</h2>
+            <p class="section-subtitle text-center" id="proj-subtitle" data-reveal>A collection of projects I've built, ranging from user interfaces to complex backend systems.</p>
+            
+            <div class="projects-grid">
+                <div class="project-card" data-reveal>
+                    <div class="project-img-wrapper">
+                        <img src="images/project1.jpeg" alt="SnackFlow">
+                    </div>
+                    <div class="project-info">
+                        <h3>SnackFlow </h3>
+                        <p id="desc-proj1">Managed project planning and coordinated with team members as a Project Manager. </p>
+                        <div class="tech-stack">
+                            <span class="tech-pill"><i class="fab fa-html5"></i> HTML</span>
+                            <span class="tech-pill"><i class="fab fa-css3-alt"></i> CSS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-reveal data-reveal-delay="1">
+                    <div class="project-img-wrapper">
+                        <img src="images/project2.png" alt="Yon Coffee">
+                    </div>
+                    <div class="project-info">
+                        <h3>Yon Coffee </h3>
+                        <p id="desc-proj2">System Analyst. Analyzed system requirements and designed system and database flow. </p>
+                        <div class="tech-stack">
+                            <span class="tech-pill"><i class="fab fa-figma"></i> Figma</span>
+                            <span class="tech-pill"><i class="fas fa-project-diagram"></i> System Design</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-reveal data-reveal-delay="2">
+                    <div class="project-img-wrapper">
+                        <img src="images/project3.jpeg" alt="Klinik Sehati">
+                    </div>
+                    <div class="project-info">
+                        <h3>Klinik Sehati </h3>
+                        <p id="desc-proj3">Programmer. Developed website features using Laravel and MySQL. Built management modules. </p>
+                        <div class="tech-stack">
+                            <span class="tech-pill"><i class="fab fa-laravel"></i> Laravel</span>
+                            <span class="tech-pill"><i class="fas fa-database"></i> MySQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section container">
+            <div class="contact-left" data-reveal>
+                <h2 class="section-title">Get In <span class="highlight-dark">Touch.</span></h2>
+                <p class="contact-desc" id="contact-desc">Have a project idea, a question, or just want to say hi? Feel free to drop a message. I'm always open to new collaborative opportunities.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="icon-circle"><i class="far fa-envelope"></i></div>
+                        <div>
+                            <span class="label">EMAIL</span>
+                            <span class="value">m.lutfi240904@gmail.com</span> 
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="icon-circle pink-circle"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <span class="label">LOKASI</span>
+                            <span class="value">Jember, Jawa Timur</span> 
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-right" data-reveal data-reveal-delay="1">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label id="label-name">Full Name</label>
+                        <input type="text" placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label id="label-email">Email Address</label>
+                        <input type="email" placeholder="name@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label id="label-msg">Message</label>
+                        <textarea rows="4" placeholder="Tell me about your project or idea..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-submit"><i class="far fa-paper-plane"></i> <span id="btn-send">Send Message</span></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="footer-year"></span> Mohamad Lutfi Majid — crafted line by line.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
